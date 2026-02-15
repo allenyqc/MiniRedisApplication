@@ -1,0 +1,5 @@
+AOF loaded from appendonly.aof
+MiniRedis listening on port 6380
+Client connected: /127.0.0.1:51824
+recv: GET user1
+recv: QUIT

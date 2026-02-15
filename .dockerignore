@@ -1,0 +1,9 @@
+.git
+*.class
+*.log
+*.lck
+data/
+runtime1/
+runtime2/
+feature_runtime/
+resp_runtime/

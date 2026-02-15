@@ -1,0 +1,60 @@
+2月 14, 2026 9:46:49 下午 MiniRedisServer main
+INFO: Starting MiniRedis with config: port=6384, threads=32, dir=feature_runtime, aof=appendonly.aof, maxkeys=2, log=server.log
+2月 14, 2026 9:46:49 下午 MiniRedisServer loadFromAof
+INFO: AOF replay complete, commands applied: 0
+2月 14, 2026 9:46:49 下午 MiniRedisServer loadFromAof
+INFO: AOF loaded from /Users/qiancheng/Documents/Redis/feature_runtime/appendonly.aof
+2月 14, 2026 9:46:49 下午 MiniRedisServer main
+INFO: MiniRedis listening on port 6384
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53266
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53267
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53268
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53269
+2月 14, 2026 9:46:50 下午 MiniRedisServer ensureCapacityForNewKey
+INFO: LRU evicted key: b
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53270
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53271
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53272
+2月 14, 2026 9:46:50 下午 MiniRedisServer ensureCapacityForNewKey
+INFO: LRU evicted key: c
+2月 14, 2026 9:46:50 下午 MiniRedisServer ensureCapacityForNewKey
+INFO: LRU evicted key: a
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53273
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53274
+2月 14, 2026 9:46:50 下午 MiniRedisServer ensureCapacityForNewKey
+INFO: LRU evicted key: x
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53275
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53276
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53277
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53278
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53279
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53280
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53281
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53282
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53283
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53284
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53285
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53286
+2月 14, 2026 9:46:50 下午 MiniRedisServer main
+INFO: Client connected: /127.0.0.1:53287
